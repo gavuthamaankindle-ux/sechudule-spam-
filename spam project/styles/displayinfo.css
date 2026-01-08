@@ -1,0 +1,49 @@
+body{
+  background-color: rgb(7, 63, 63);
+}
+.container{background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+    padding: 2rem;
+    color: white;
+    margin:10px;}
+.task-display{
+display:grid;
+grid-template-columns: repeat(auto-fit, 220px);
+grid-column-gap:5px;
+grid-row-gap:5px;}
+.display-tasks{
+background-color: rgb(255, 255, 255);
+border-radius: 15px;
+border-color: black;
+color: black;
+width: 210px;
+padding: 5px;
+}
+.class-content{background-color: rgb(72, 121, 163);
+border-radius: 15px;
+margin: 5px;
+width: 190px;
+padding: 3px;
+font-size: 20px;}
+
+.choas{
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+  background-color: rgb(185, 204, 222);
+  cursor: pointer;
+}
+
+.back{
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 10px;
+  background-color: rgb(185, 204, 222);
+  cursor: pointer;
+}
